@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "ee4f94f2157f6eb6",
+    "type": "split",
+    "children": [
+      {
+        "id": "d930800992214013",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ece84fbc27034553",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "documents/INDEX.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "INDEX.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0ac1f984f36600d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ad1c87b3889d9b3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "409a56ffcc01b511",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "de0b894e9bf7fe16",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6be0dcbe6ae00e0b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a120ab8b62a5b5eb",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ce265f1b34762e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "13371503da562b14",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "documents/TROUBLESHOOTING-common-errors.md.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TROUBLESHOOTING-common-errors.md"
+            }
+          },
+          {
+            "id": "20bbe605ebd3dacf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "documents/TROUBLESHOOTING-common-errors.md.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TROUBLESHOOTING-common-errors.md"
+            }
+          },
+          {
+            "id": "f0bb59007dcfbc67",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f6fd5cd9835fdea5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6b3929978b902546",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "documents/TROUBLESHOOTING-common-errors.md.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TROUBLESHOOTING-common-errors.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ece84fbc27034553",
+  "lastOpenFiles": [
+    "documents/readme.md.md",
+    "documents/TROUBLESHOOTING-common-errors.md.md",
+    "documents/DEV-environment.md.md",
+    "documents/DEV-scripts.md.md",
+    "documents/DEV-local-setup.md.md",
+    "documents/TESTING-test-cases.md.md",
+    "documents/TESTING-unit-tests.md.md",
+    "documents/TESTING-test-strategy.md.md",
+    "documents/STORAGE-data-structure.md.md",
+    "documents/STORAGE-json-storage.md.md",
+    "documents/API-todo-api.md.md",
+    "documents/API-auth-api.md.md",
+    "documents/FEATURES-todo-management.md.md",
+    "documents/FEATURES-rbac.md.md",
+    "documents/Feature-authentication.md.md",
+    "documents/arch-request-flow.md.md",
+    "documents/Arch-folder-struct.md.md",
+    "documents/Arch-appoverview.md.md",
+    "documents/INDEX.md.md",
+    "README.md",
+    "documents"
+  ]
+}
